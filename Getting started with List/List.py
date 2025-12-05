@@ -1,0 +1,15 @@
+fruits = ['apple','banana','strawberry','orange']
+print(fruits)
+for i in fruits:
+    print(i)
+print(len(fruits))
+print(fruits[2])
+print(fruits[1:3])
+fruits.append('kiwi')
+print(fruits)
+fruits.remove('banana')
+print(fruits)
+fruits.sort()
+print(fruits)
+fruits.reverse()
+print(fruits)
